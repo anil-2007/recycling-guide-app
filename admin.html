@@ -1,0 +1,60 @@
+<!-- admin.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Admin - Recycling App</title>
+  <link rel="stylesheet" href="style.css" />
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header>
+    <h1>🛠 Admin</h1>
+    <p>Manage items & tips (simple beginner admin). Sign in with Firebase account first on Profile page.</p>
+  </header>
+
+  <nav>
+    <a href="index.html">🏠 Home</a>
+    <a href="search.html">🔍 Search</a>
+    <a href="tips.html">🌱 Tips</a>
+    <a href="profile.html">👤 Profile</a>
+  </nav>
+
+  <section class="container">
+    <div class="card">
+      <h3>Add / Edit Item</h3>
+      <input id="itemName" type="text" placeholder="Item name (e.g., Plastic Bottle)" />
+      <select id="itemCategory">
+        <option value="Plastic">Plastic</option>
+        <option value="Paper">Paper</option>
+        <option value="Metal">Metal</option>
+        <option value="E-waste">E-waste</option>
+        <option value="Other">Other</option>
+      </select>
+      <textarea id="itemInstructions" placeholder="Recycling instructions" rows="3"></textarea>
+      <input id="itemEcoTip" type="text" placeholder="Short eco tip (optional)" />
+      <button id="addItemBtn">Add Item</button>
+    </div>
+
+    <div class="card">
+      <h3>Add Tip</h3>
+      <input id="tipText" type="text" placeholder="Tip text" />
+      <button id="addTipBtn">Add Tip</button>
+    </div>
+
+    <div class="card" style="grid-column:1 / -1;">
+      <h3>Analytics</h3>
+      <p>Total registered users: <span id="totalUsers">0</span></p>
+      <p>Total items recycled (sum of users' counts): <span id="totalRecycled">0</span></p>
+
+      <h4 style="margin-top:12px">Items in DB</h4>
+      <table class="table" id="itemsTable">
+        <thead><tr><th>Name</th><th>Category</th><th>Actions</th></tr></thead>
+        <tbody id="itemsTbody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <footer>Admin • Keep your data safe • Beginner project</footer>
+</body>
+</html>
